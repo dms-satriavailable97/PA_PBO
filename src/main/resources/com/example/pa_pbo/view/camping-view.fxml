@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="14" style="-fx-padding: 16; -fx-background-color: #F0F4F0;"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.pa_pbo.controller.CampingController"
+      stylesheets="@../css/style.css">
+
+    <HBox styleClass="view-header" alignment="CENTER_LEFT">
+        <Label text="🏕  Data Penyewaan Alat Camping" styleClass="view-header-title"/>
+    </HBox>
+
+    <VBox styleClass="card" spacing="12">
+        <Label fx:id="lblFormTitle" text="Form Penyewaan" styleClass="section-label"/>
+
+        <GridPane hgap="14" vgap="10">
+            <Label text="Pilih Alat"       GridPane.columnIndex="0" GridPane.rowIndex="0" styleClass="field-label"/>
+            <ComboBox fx:id="cbPilihAlat"  GridPane.columnIndex="1" GridPane.rowIndex="0"
+                      promptText="Pilih dari katalog" prefWidth="280" styleClass="combo-box"/>
+
+            <Label fx:id="lblInfoAlat"     GridPane.columnIndex="1" GridPane.rowIndex="1"
+                   text="" styleClass="label-info"/>
+
+            <Label text="Nama Penyewa"     GridPane.columnIndex="0" GridPane.rowIndex="2" styleClass="field-label"/>
+            <TextField fx:id="tfPenyewa"   GridPane.columnIndex="1" GridPane.rowIndex="2"
+                       promptText="Nama penyewa" styleClass="text-field"/>
+
+            <Label text="Tanggal Mulai"    GridPane.columnIndex="0" GridPane.rowIndex="3" styleClass="field-label"/>
+            <DatePicker fx:id="dpTanggalMulai"  GridPane.columnIndex="1" GridPane.rowIndex="3"
+                        prefWidth="280" promptText="dd/MM/yyyy"/>
+
+            <Label text="Tanggal Selesai"  GridPane.columnIndex="0" GridPane.rowIndex="4" styleClass="field-label"/>
+            <DatePicker fx:id="dpTanggalSelesai" GridPane.columnIndex="1" GridPane.rowIndex="4"
+                        prefWidth="280" promptText="dd/MM/yyyy"/>
+        </GridPane>
+
+        <HBox spacing="8" alignment="CENTER_RIGHT">
+            <Button fx:id="btnBatalEdit" text="✕  Batal Edit"
+                    onAction="#handleBatalEdit" styleClass="btn-danger"/>
+            <Button fx:id="btnTambah" text="✚  Tambah Sewa"
+                    onAction="#handleTambah" styleClass="btn-primary"/>
+            <Button text="ℹ  Info Syarat" onAction="#handleInfoSyarat" styleClass="btn-info"/>
+        </HBox>
+    </VBox>
+
+    <TableView fx:id="tableSewa" VBox.vgrow="ALWAYS" styleClass="table-view">
+        <columns>
+            <TableColumn fx:id="colNamaAlat" text="Nama Alat"    prefWidth="145"/>
+            <TableColumn fx:id="colJenis"    text="Jenis"         prefWidth="80"/>
+            <TableColumn fx:id="colPenyewa"  text="Penyewa"       prefWidth="110"/>
+            <TableColumn fx:id="colTanggal"  text="Tanggal Sewa"  prefWidth="140"/>
+            <TableColumn fx:id="colLamaSewa" text="Lama"          prefWidth="55"/>
+            <TableColumn fx:id="colStatus"   text="Status"        prefWidth="95"/>
+            <TableColumn fx:id="colAksi"     text="Aksi"          prefWidth="270"/>
+        </columns>
+        <placeholder><Label text="Belum ada data penyewaan"/></placeholder>
+    </TableView>
+
+</VBox>

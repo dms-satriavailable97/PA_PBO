@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="14" style="-fx-padding: 16; -fx-background-color: #F0F4F0;"
+      stylesheets="@../css/style.css"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.pa_pbo.controller.KatalogController">
+
+    <HBox alignment="CENTER_LEFT" styleClass="view-header">
+        <Label styleClass="view-header-title" text="📋  Kelola Katalog Alat Camping"/>
+    </HBox>
+
+    <VBox spacing="12" styleClass="card">
+        <HBox alignment="CENTER_LEFT" spacing="8">
+            <Label fx:id="lblFormTitle" text="Tambah Alat" styleClass="section-label"/>
+        </HBox>
+
+        <GridPane hgap="14" vgap="10">
+            <Label styleClass="field-label" text="Nama Alat"
+                   GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextField fx:id="tfNama" prefWidth="200" promptText="Contoh: Tenda Rei Half Dome 2"
+                       styleClass="text-field"
+                       GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+            <Label styleClass="field-label" text="Jenis"
+                   GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <ComboBox fx:id="cbJenis" prefWidth="200" promptText="Pilih Jenis"
+                      styleClass="combo-box"
+                      GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+            <Label styleClass="field-label" text="Spesifikasi"
+                   GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+            <TextField fx:id="tfSpesifikasi" prefWidth="180"
+                       promptText="Contoh: 2 orang / 60 liter"
+                       styleClass="text-field"
+                       GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+            <Label styleClass="field-label" text="Harga/Hari (Rp)"
+                   GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+            <TextField fx:id="tfHarga" prefWidth="180" promptText="Contoh: 50000"
+                       styleClass="text-field"
+                       GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+            <Label styleClass="field-label" text="Stok"
+                   GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextField fx:id="tfStok" prefWidth="100" promptText="Contoh: 3"
+                       styleClass="text-field"
+                       GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+            <columnConstraints>
+                <ColumnConstraints minWidth="120"/>
+                <ColumnConstraints minWidth="205"/>
+                <ColumnConstraints minWidth="130"/>
+                <ColumnConstraints minWidth="185"/>
+            </columnConstraints>
+        </GridPane>
+
+        <HBox spacing="8" alignment="CENTER_RIGHT">
+            <Button fx:id="btnBatalEdit" text="✕  Batal Edit"
+                    onAction="#handleBatalEdit" styleClass="btn-danger"/>
+            <Button fx:id="btnTambah" text="✚  Tambah"
+                    onAction="#handleTambah" styleClass="btn-primary"/>
+        </HBox>
+    </VBox>
+
+    <TableView fx:id="tableKatalog" styleClass="table-view" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colNama"       prefWidth="165" text="Nama Alat"/>
+            <TableColumn fx:id="colJenis"      prefWidth="90"  text="Jenis"/>
+            <TableColumn fx:id="colSpesifikasi" prefWidth="115" text="Spesifikasi"/>
+            <TableColumn fx:id="colHarga"      prefWidth="90"  text="Harga/Hari"/>
+            <TableColumn fx:id="colStatus"     prefWidth="75"  text="Status"/>
+            <TableColumn fx:id="colStok"       prefWidth="50"  text="Stok"/>
+            <TableColumn fx:id="colAksi"       prefWidth="140" text="Aksi"/>
+        </columns>
+        <placeholder><Label text="Belum ada data alat camping"/></placeholder>
+    </TableView>
+
+</VBox>
