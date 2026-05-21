@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="14" style="-fx-padding: 16; -fx-background-color: #F0F4F0;"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.pa_pbo.controller.AkunController"
+      stylesheets="@../css/style.css">
+
+    <HBox styleClass="view-header" alignment="CENTER_LEFT">
+        <Label text="👤  Kelola Akun Admin" styleClass="view-header-title"/>
+    </HBox>
+
+    <VBox styleClass="card" spacing="12">
+        <Label fx:id="lblFormTitle" text="Tambah Akun" styleClass="section-label"/>
+
+        <GridPane hgap="14" vgap="10">
+            <Label text="Username"  GridPane.columnIndex="0" GridPane.rowIndex="0" styleClass="field-label"/>
+            <TextField fx:id="tfUsername" GridPane.columnIndex="1" GridPane.rowIndex="0"
+                       promptText="Username" prefWidth="260" styleClass="text-field"/>
+
+            <Label text="Password"  GridPane.columnIndex="0" GridPane.rowIndex="1" styleClass="field-label"/>
+            <PasswordField fx:id="pfPassword" GridPane.columnIndex="1" GridPane.rowIndex="1"
+                           promptText="Password" styleClass="password-field"/>
+
+            <Label text="Role"      GridPane.columnIndex="0" GridPane.rowIndex="2" styleClass="field-label"/>
+            <ComboBox fx:id="cbRole" GridPane.columnIndex="1" GridPane.rowIndex="2"
+                      promptText="Pilih Role" prefWidth="260" styleClass="combo-box"/>
+        </GridPane>
+
+        <HBox spacing="8" alignment="CENTER_RIGHT">
+            <Button fx:id="btnBatalEdit" text="✕  Batal Edit"
+                    onAction="#handleBatalEdit" styleClass="btn-danger"/>
+            <Button fx:id="btnTambah" text="✚  Tambah"
+                    onAction="#handleTambah" styleClass="btn-primary"/>
+        </HBox>
+    </VBox>
+
+    <TableView fx:id="tableAkun" VBox.vgrow="ALWAYS" styleClass="table-view">
+        <columns>
+            <TableColumn fx:id="colUsername" text="Username" prefWidth="220"/>
+            <TableColumn fx:id="colRole"     text="Role"     prefWidth="140"/>
+            <TableColumn fx:id="colAksi"     text="Aksi"     prefWidth="165"/>
+        </columns>
+        <placeholder><Label text="Belum ada akun terdaftar"/></placeholder>
+    </TableView>
+
+</VBox>

@@ -1,0 +1,388 @@
+/* ============================================================
+   style.css - Sistem Penyewaan Alat Camping
+   ============================================================ */
+
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #F0F4F0;
+}
+
+/* ---------- NAVBAR / TOPBAR ---------- */
+.topbar {
+    -fx-background-color: #1B4332;
+    -fx-padding: 10 16 10 16;
+}
+
+.topbar-username {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.btn-logout {
+    -fx-background-color: #E63946;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-padding: 5 14 5 14;
+    -fx-cursor: hand;
+}
+
+.btn-logout:hover {
+    -fx-background-color: #C1121F;
+}
+
+/* ---------- TAB PANE ---------- */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #D8EAE0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #C8DFD0;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 7 20 7 20;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #2D6A4F;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #2D6A4F;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+/* ---------- CONTENT AREA ---------- */
+.content-area {
+    -fx-background-color: #F0F4F0;
+    -fx-padding: 16;
+    -fx-spacing: 14;
+}
+
+/* ---------- HEADER BAR PER VIEW ---------- */
+.view-header {
+    -fx-background-color: #2D6A4F;
+    -fx-padding: 10 16 10 16;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.view-header-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- CARD ---------- */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0, 0, 3);
+    -fx-padding: 16;
+}
+
+/* ---------- SECTION LABEL ---------- */
+.section-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1B4332;
+}
+
+.field-label {
+    -fx-text-fill: #444444;
+    -fx-font-size: 13px;
+}
+
+/* ---------- TEXT FIELD & PASSWORD ---------- */
+.text-field, .password-field {
+    -fx-background-color: #F8FAF8;
+    -fx-border-color: #C8DFD0;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 8 12 8 12;
+    -fx-pref-height: 36px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #40916C;
+    -fx-background-color: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(64,145,108,0.2), 6, 0, 0, 0);
+}
+
+/* ---------- COMBO BOX ---------- */
+.combo-box {
+    -fx-background-color: #F8FAF8;
+    -fx-border-color: #C8DFD0;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-border-width: 1.5px;
+    -fx-pref-height: 36px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #40916C;
+}
+
+.combo-box .list-cell {
+    -fx-padding: 5 10 5 10;
+    -fx-background-color: transparent;
+}
+
+/* ---------- TOMBOL HIJAU ---------- */
+.btn-primary {
+    -fx-background-color: #40916C;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+    -fx-pref-height: 34px;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #2D6A4F;
+    -fx-effect: dropshadow(gaussian, rgba(45,106,79,0.35), 8, 0, 0, 2);
+}
+
+/* ---------- TOMBOL ORANYE (edit/kembali) ---------- */
+.btn-warning {
+    -fx-background-color: #F4A261;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+    -fx-pref-height: 34px;
+}
+
+.btn-warning:hover {
+    -fx-background-color: #E76F51;
+}
+
+/* ---------- TOMBOL MERAH (hapus) ---------- */
+.btn-danger {
+    -fx-background-color: #E63946;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+    -fx-pref-height: 34px;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #C1121F;
+}
+
+/* ---------- TOMBOL INFO (biru) ---------- */
+.btn-info {
+    -fx-background-color: #3A86FF;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+    -fx-pref-height: 34px;
+}
+
+.btn-info:hover {
+    -fx-background-color: #2667CC;
+}
+
+/* ---------- TOMBOL LOGIN ---------- */
+.btn-login {
+    -fx-background-color: #40916C;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 50px;
+    -fx-padding: 10 40 10 40;
+    -fx-cursor: hand;
+    -fx-pref-height: 42px;
+}
+
+.btn-login:hover {
+    -fx-background-color: #2D6A4F;
+    -fx-effect: dropshadow(gaussian, rgba(45,106,79,0.4), 12, 0, 0, 3);
+}
+
+/* ---------- LOGIN PANEL ---------- */
+.login-left {
+    -fx-background-color: #1B4332;
+}
+
+.login-right {
+    -fx-background-color: #FFFFFF;
+}
+
+.login-brand {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+.login-tagline {
+    -fx-text-fill: #95D5B2;
+    -fx-font-size: 11px;
+    -fx-alignment: CENTER;
+    -fx-wrap-text: true;
+}
+
+.login-heading {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1B4332;
+}
+
+/* ---------- TABLE VIEW ---------- */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #D8EAE0;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2D6A4F;
+    -fx-background-radius: 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10 8 10 8;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #EEF4F0 transparent;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #F7FBF8;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #D8F3DC;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #95D5B2;
+}
+
+.table-view .table-row-cell:selected .label {
+    -fx-text-fill: #1B4332;
+}
+
+/* ---------- LABEL ERROR & INFO ---------- */
+.label-error {
+    -fx-text-fill: #E63946;
+    -fx-font-size: 11px;
+}
+
+.label-info {
+    -fx-text-fill: #74A98A;
+    -fx-font-size: 11px;
+}
+
+/* ---------- SCROLL BAR ---------- */
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #95D5B2;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #F0F4F0;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+/* ---------- COMBOBOX DROPDOWN FIX (teks kelihatan saat hover) ---------- */
+.combo-box-popup .list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #C8DFD0;
+    -fx-border-width: 1.5px;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #222222;
+    -fx-padding: 6 12 6 12;
+    -fx-font-size: 13px;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #D8F3DC;
+    -fx-text-fill: #1B4332;
+}
+
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #2D6A4F;
+    -fx-text-fill: #FFFFFF;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #222222;
+    -fx-padding: 4 10 4 10;
+}
+
+/* ---------- DatePicker style ---------- */
+.date-picker {
+    -fx-background-color: #F8FAF8;
+    -fx-border-color: #C8DFD0;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-border-width: 1.5px;
+    -fx-pref-height: 36px;
+}
+
+.date-picker:focused {
+    -fx-border-color: #40916C;
+}
+
+.date-picker .text-field {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* ---------- TOMBOL CETAK (teal) ---------- */
+.btn-cetak {
+    -fx-background-color: #40916C;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+    -fx-pref-height: 34px;
+}
+
+.btn-cetak:hover {
+    -fx-background-color: #1B4332;
+}

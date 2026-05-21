@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.pa_pbo.controller.DashboardController"
+      spacing="0" stylesheets="@../css/style.css">
+
+    <!-- TOPBAR dengan nama user + tombol logout -->
+    <HBox styleClass="topbar" alignment="CENTER_LEFT" spacing="10">
+        <Label fx:id="lblNamaUser" styleClass="topbar-username"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="btnLogout" text="⏻  Logout" onAction="#handleLogout"
+                styleClass="btn-logout"/>
+    </HBox>
+
+    <TabPane tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+        <Tab text="📋  Katalog Alat"><fx:include source="katalog-view.fxml"/></Tab>
+        <Tab text="🏕  Penyewaan"><fx:include source="camping-view.fxml"/></Tab>
+    </TabPane>
+
+</VBox>
